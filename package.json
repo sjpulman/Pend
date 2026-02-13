@@ -1,0 +1,29 @@
+{
+  "name": "pend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "prisma generate && nuxt prepare"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.5.0",
+    "nuxt": "^3.16.0",
+    "nuxt-auth-utils": "^0.5.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@nuxtjs/color-mode": "^4.0.0",
+    "@nuxtjs/tailwindcss": "6.12.2",
+    "@oxc-minify/binding-darwin-arm64": "^0.112.0",
+    "@oxc-parser/binding-darwin-arm64": "^0.112.0",
+    "@oxc-transform/binding-darwin-arm64": "^0.112.0",
+    "prisma": "^6.5.0",
+    "typescript": "^5.7.0"
+  }
+}
